@@ -1,6 +1,6 @@
 # 작업 화면
 
-[<img src="docs/demo.gif" width="704" alt="작업 14개를 한 화면에서 보다가 바쁜 쪽으로 다가갔다가 전체로 돌아오는 장면">](docs/demo.mp4)
+[<img src="docs/demo.gif" width="704" alt="작업 14개를 한 화면에서 보다가 바쁜 쪽으로 다가갔다가 전체로 돌아오는 장면">](https://ganggyunggyu1.github.io/agent-canvas/)
 
 한 맥에서 Claude Code와 Codex가 어떤 파일을 고치고 어떤 명령을 돌리는지 이름표 달린 커서로 보여 줘요.
 
@@ -17,7 +17,7 @@
 
 ## 화면에 보이는 것
 
-[전체 화면](docs/whole.png) · [다가간 화면](docs/zoom.png) · [소리 있는 영상](docs/demo.mp4) · [단축키와 자세한 사용법](docs/usage.md)
+[전체 화면](docs/whole.png) · [다가간 화면](docs/zoom.png) · [소리 있는 영상](https://ganggyunggyu1.github.io/agent-canvas/) · [단축키와 자세한 사용법](docs/usage.md)
 
 작업마다 큰 사각형이 하나씩 있어요. 이 사각형을 **프레임**이라고 불러요. 프레임 안에서 커서를 따라가면 읽는 파일, 새로 넣은 코드, 실행한 명령을 볼 수 있어요. 다른 작업자에게 맡긴 일은 작은 커서로 함께 표시해요.
 

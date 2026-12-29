@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>작업 화면</title>
+<meta name="description" content="Claude Code와 Codex가 지금 하는 일을 이름표 커서로 보여 주는 맥용 실시간 화면">
+<meta property="og:title" content="작업 화면">
+<meta property="og:description" content="Claude Code와 Codex가 지금 하는 일을 이름표 커서로 보여 주는 맥용 실시간 화면">
+<meta property="og:image" content="https://ganggyunggyu1.github.io/agent-canvas/poster.jpg">
+<style>
+@font-face{font-family:Pretendard;src:local("Pretendard Variable"),local("Pretendard");font-weight:100 900}
+*{box-sizing:border-box;margin:0}
+body{min-height:100svh;background:#141414;color:#f2f2f2;font:400 17px/1.6 Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;word-break:keep-all;display:grid;align-content:center;padding:clamp(20px,4vw,56px)}
+main{width:100%;max-width:min(1280px,calc((100svh - 220px)*16/9));min-width:min(100%,320px);margin:auto}
+video{display:block;width:100%;aspect-ratio:16/9;background:#1f1f1f;border:1px solid #333;border-radius:6px}
+header{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 32px;margin-bottom:20px}
+h1{font-size:clamp(26px,3vw,36px);line-height:1.25;font-weight:700;letter-spacing:-.02em}
+p{color:#b5b5b5;margin-top:4px}
+nav{display:flex;gap:20px}
+a{color:#f2f2f2;text-decoration:underline;text-decoration-color:#6b6b6b;text-underline-offset:5px;padding:8px 0}
+a:hover{text-decoration-color:#fff}
+a:focus-visible,video:focus-visible{outline:2px solid #fff;outline-offset:4px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><h1>작업 화면</h1><p>AI 여럿이 어떤 파일을 고치고 무슨 명령을 돌리는지 한 화면에서 봐요.</p></div>
+<nav><a href="https://github.com/ganggyunggyu1/agent-canvas">GitHub에서 코드 보기</a><a href="whole.png">전체 화면 그림</a></nav>
+</header>
+<video src="demo.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video>
+</main>
+</body>
+</html>
