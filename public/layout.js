@@ -95,7 +95,8 @@ function arrange(){
   for(const b of items)b.room?drawRoom(b):draw(b.id);
   links();aim();relabel();
 }
-new ResizeObserver(()=>arrange()).observe(stage);
+// 느린 연결에서는 camera.js보다 먼저 불릴 수 있어서 모두 받은 뒤에 켠다
+addEventListener('load',()=>new ResizeObserver(()=>arrange()).observe(stage));
 const seatFrame=(b,x,y,w,h)=>{
   const was=b.w&&{x:b.x,y:b.y,w:b.w,h:b.h};
   if(was&&was.x===x&&was.y===y&&was.w===w&&was.h===h)return;

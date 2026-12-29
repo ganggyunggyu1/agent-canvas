@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const checkText = (label, text) => {
-  const privateText = /\/(?:Users|home)\/|[\w.+-]+@[\w.-]+\.\w+|IG\s*-|(?:^|\s)@[\w.]+|(?:^|\D)(?:\+82[-. ]?1\d|01\d|0\d{1,2}(?=[-. ]))[-. ]?\d{3,4}[-. ]?\d{4}(?!\d)/im
+  const privateText = /\/(?:Users|home)\/|[\w.+-]+@[\w.-]+\.\w+|IG\s*-|(?:^|\s)@(?!font-face|media|keyframes|supports)[\w.]+|(?:^|\D)(?:\+82[-. ]?1\d|01\d|0\d{1,2}(?=[-. ]))[-. ]?\d{3,4}[-. ]?\d{4}(?!\d)/im
   assert(!privateText.test(text.normalize('NFC')), label + '에 공개 전 검토할 정보가 있어요.')
 }
 const inspect = path => {
@@ -17,7 +17,7 @@ const inspect = path => {
     checkText('파일 이름', item.name)
     const file = join(path, item.name)
     if (item.isDirectory()) inspect(file)
-    else if (!/\.(png|webp|gif|mp4)$/.test(file)) checkText(item.name, readFileSync(file, 'utf8'))
+    else if (!/\.(png|jpe?g|webp|gif|mp4)$/.test(file)) checkText(item.name, readFileSync(file, 'utf8'))
   }
 }
 const port = createServer().listen(0, '127.0.0.1')
