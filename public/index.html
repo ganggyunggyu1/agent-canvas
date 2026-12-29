@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>작업 화면</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 23'%3E%3Cpath d='M2 2l5.6 17.4 3.5-7 7.4-2.8z' fill='%23fff' stroke='%23222' stroke-width='1.5'/%3E%3C/svg%3E">
+<link rel="preload" href="/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/desk.css">
+<body>
+<div id="asks"></div>
+<main>
+<div id="stage"><div id="tall"></div>
+<div id="world"><svg id="lines" aria-hidden="true"></svg></div>
+<div id="cursors" aria-hidden="true"></div>
+<div id="none">지금 움직이는 작업이 없어요.<br>클로드나 코덱스에 일을 시키면 여기에 나타나요.</div></div>
+<form hidden><input maxlength="500" required aria-label="방에 부탁 남기기"><button>보내기</button></form>
+</main>
+<div id="top">
+<div class="bar"><button id="showlist" class="side" title="작업 목록 [" aria-label="작업 목록" aria-expanded="false"></button><output></output><span id="count" role="status"></span></div>
+<div class="bar" id="modes"><button id="auto" aria-pressed="true" title="일하는 곳을 돌아가며 보여 줘요">자동</button><button id="all" aria-pressed="false" title="0">전체</button><button id="follow" aria-pressed="false">따라가기</button><button id="record" title="R">녹화 틀</button><button id="ratio">16:9</button><button id="showfeed" class="side right" title="방금 한 일 ]" aria-label="방금 한 일" aria-expanded="false"></button></div>
+</div>
+<aside id="list" aria-label="작업 목록"></aside>
+<aside id="feed" aria-label="방금 한 일"></aside>
+<nav><button id="play">재생</button><div id="track"><input type="range" min="0" max="3600000" step="100" value="3600000" aria-label="지난 60분"></div><button id="speed">1배</button><button id="now">지금</button></nav>
+<dialog></dialog>
+<script>let BOOT=null;/*자료*/</script>
+<script src="/core.js"></script>
+<script src="/layout.js"></script>
+<script src="/cursor.js"></script>
+<script src="/camera.js"></script>
+<script src="/desk.js"></script>
+<script src="/history.js"></script>
